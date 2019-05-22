@@ -4,9 +4,10 @@ CockroachDB (CRDB) is nearly compatible with PostgreSQL, but there are many nota
 
 ## Supported versions
 
-CockroachDB v2.1.6 is supported.
+The supported versions of CockroachDB are:
 
-The latest release (v19.1.0), has a bug affecting empty array inserts, but it is being fixed for a patch release: https://github.com/cockroachdb/cockroach/pull/37398
+* v2.1.6+
+* v19.1.1.  NOTEL v19.1.0, has a bug affecting empty array inserts, which was fixed in 19.1.1.
 
 ## Installation
 
