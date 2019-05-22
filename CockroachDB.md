@@ -47,3 +47,17 @@ drop database dcrdata cascade;
 ```sql
 SET experimental_serial_normalization = sql_sequence;
 ```
+
+### Disable WAL sync
+
+2.1.x and earlier:
+
+```sql
+SET CLUSTER SETTING kv.raft_log.synchronize=false;
+```
+
+19.1.0 and later:
+
+```sql
+SET CLUSTER SETTING kv.raft_log.disable_synchronization_unsafe=true;
+```
