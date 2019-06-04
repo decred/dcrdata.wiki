@@ -51,6 +51,8 @@ SET experimental_serial_normalization = sql_sequence;
 
 ### Disable WAL sync
 
+Each time `cockroachdb start ...` is run, cluster settings must be (re)applied.
+
 2.1.x and earlier:
 
 ```sql
@@ -61,4 +63,13 @@ SET CLUSTER SETTING kv.raft_log.synchronize=false;
 
 ```sql
 SET CLUSTER SETTING kv.raft_log.disable_synchronization_unsafe=true;
+```
+
+### Other cluster settings
+
+```sql
+SET CLUSTER SETTING diagnostics.reporting.enabled=false;
+SET CLUSTER SETTING diagnostics.reporting.send_crash_reports=false;
+set CLUSTER SETTING compactor.enabled=false; -- few deletes
+SET CLUSTER SETTING kv.bulk_sst.sync_size="16MiB";
 ```
