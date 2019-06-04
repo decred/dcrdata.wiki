@@ -11,9 +11,9 @@ The supported versions of CockroachDB are:
 
 ## Installation
 
-Follow [the linked instructions to install the 2.1 series of the "Core" version](https://www.cockroachlabs.com/docs/v2.1/install-cockroachdb-linux.html) of CockroachDB.
+Follow [the linked instructions to install the 19.1 series of the "Core" version](https://www.cockroachlabs.com/docs/v19.1/install-cockroachdb-linux.html) of CockroachDB.
 
-Then start up a local cluster using your method of choice as described on https://www.cockroachlabs.com/docs/v2.1/start-a-local-cluster.html
+Then start up a local cluster using your method of choice as described on https://www.cockroachlabs.com/docs/v19.1/start-a-local-cluster.html
 
 ## Useful queries
 
@@ -59,7 +59,7 @@ Each time `cockroachdb start ...` is run, cluster settings must be (re)applied.
 SET CLUSTER SETTING kv.raft_log.synchronize=false;
 ```
 
-19.1.0 and later:
+19.1.1 and later:
 
 ```sql
 SET CLUSTER SETTING kv.raft_log.disable_synchronization_unsafe=true;
